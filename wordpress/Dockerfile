@@ -1,3 +1,3 @@
 FROM wordpress:php8.2-apache
 
-COPY . /var/www/html/
+COPY wordpress/ /var/www/html/
