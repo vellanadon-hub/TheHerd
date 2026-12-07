@@ -20,16 +20,16 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'database_name_here' );
+define( 'DB_NAME', getenv('WORDPRESS_DB_NAME') );
 
 /** Database username */
-define( 'DB_USER', 'username_here' );
+define( 'DB_USER', getenv('WORDPRESS_DB_USER') );
 
 /** Database password */
-define( 'DB_PASSWORD', 'password_here' );
+define( 'DB_PASSWORD', getenv('WORDPRESS_DB_PASSWORD') );
 
 /** Database hostname */
-define( 'DB_HOST', 'localhost' );
+define( 'DB_HOST', getenv('WORDPRESS_DB_HOST') );
 
 /** Database charset to use in creating database tables. */
 define( 'DB_CHARSET', 'utf8mb4' );
@@ -48,14 +48,14 @@ define( 'DB_COLLATE', '' );
  *
  * @since 2.6.0
  */
-define( 'AUTH_KEY',         'put your unique phrase here' );
-define( 'SECURE_AUTH_KEY',  'put your unique phrase here' );
-define( 'LOGGED_IN_KEY',    'put your unique phrase here' );
-define( 'NONCE_KEY',        'put your unique phrase here' );
-define( 'AUTH_SALT',        'put your unique phrase here' );
-define( 'SECURE_AUTH_SALT', 'put your unique phrase here' );
-define( 'LOGGED_IN_SALT',   'put your unique phrase here' );
-define( 'NONCE_SALT',       'put your unique phrase here' );
+define('AUTH_KEY',         'sYYKY9P(V:bqGsLAu`?:Q3#]}y*MGU9nsW-kjU1oBvq]@9cpLFn<%-^LKFJ=4*kc');
+define('SECURE_AUTH_KEY',  'j`Z&~tLVA+e%oct(SVoDB!Uz>]%.:,I|g7W`GRBNuv,=y+?%fp/.|9MiWXnoJob~');
+define('LOGGED_IN_KEY',    ';vm:[AhJz$YY;s,xG<D[&%f1}s/!|5h{Q5@XlQuIPY#}`J1i6w3=4>hJ7~Y8l=6h');
+define('NONCE_KEY',        'JoqY=_4[bI/f%[hD#eU ym+FHMbMDLVqo@>z@X_ys}|>$I,m?}P`bK9ANjCVJV^K');
+define('AUTH_SALT',        'Lb_=gF?KIng1@+CrB|D&&*!6&V8K>,1&Mpaw>+./70q0Uxw.EuD-NIV!1+Kz$*||');
+define('SECURE_AUTH_SALT', 'gs@it@$5#>DzsP-;l,Y5YvUVgc/vH&8dL0Tb1EJJjja@e|W^ts>$wl<lHFR AfEZ');
+define('LOGGED_IN_SALT',   '4~~t*2on1l576oK]LBj-1~fWF7b+<~lAdNzf1N#:>;6F(H?In?o[cZzgYgF,T;q]');
+define('NONCE_SALT',       'ri4ghgzEv+QDg`:@PF^2d?lW#wbn^/L.owaTQ$}8[<!lX9IK5ebUe`=C--?a)B+Y');
 
 /**#@-*/
 
@@ -88,6 +88,19 @@ $table_prefix = 'wp_';
 define( 'WP_DEBUG', false );
 
 /* Add any custom values between this line and the "stop editing" line. */
+
+// Aiven MySQL SSL Configuration
+define( 'MYSQL_SSL_CA', __DIR__ . '/ca.pem' );
+define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL );
+
+// Render HTTPS Proxy Configuration
+if (
+    isset($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
+    $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https'
+) {
+    $_SERVER['HTTPS'] = 'on';
+}
+
 
 
 
