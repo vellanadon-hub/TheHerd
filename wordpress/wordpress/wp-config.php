@@ -95,8 +95,8 @@ define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL );
 
 // Render HTTPS Proxy Configuration
 if (
-    isset($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
-    $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https'
+    !empty($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
+    strpos($_SERVER['HTTP_X_FORWARDED_PROTO'], 'https') !== false
 ) {
     $_SERVER['HTTPS'] = 'on';
 }
