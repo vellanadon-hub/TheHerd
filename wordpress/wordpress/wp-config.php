@@ -98,12 +98,8 @@ define( 'WP_SITEURL', 'https://theherd.onrender.com' );
 define( 'FORCE_SSL_ADMIN', false );
 
 // Render HTTPS Proxy Configuration
-if (
-    !empty($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
-    strpos($_SERVER['HTTP_X_FORWARDED_PROTO'], 'https') !== false
-) {
-    $_SERVER['HTTPS'] = 'on';
-}
+// Render HTTPS Proxy Configuration
+$_SERVER['HTTPS'] = 'on';
 
 
 
