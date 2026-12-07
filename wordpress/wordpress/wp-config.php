@@ -95,7 +95,7 @@ define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL );
 
 define( 'WP_HOME', 'https://theherd.onrender.com' );
 define( 'WP_SITEURL', 'https://theherd.onrender.com' );
-define( 'FORCE_SSL_ADMIN', true );
+define( 'FORCE_SSL_ADMIN', false );
 
 // Render HTTPS Proxy Configuration
 if (
