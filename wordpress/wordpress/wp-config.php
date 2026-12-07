@@ -93,6 +93,10 @@ define( 'WP_DEBUG', false );
 define( 'MYSQL_SSL_CA', __DIR__ . '/ca.pem' );
 define( 'MYSQL_CLIENT_FLAGS', MYSQLI_CLIENT_SSL );
 
+define( 'WP_HOME', 'https://theherd.onrender.com' );
+define( 'WP_SITEURL', 'https://theherd.onrender.com' );
+define( 'FORCE_SSL_ADMIN', true );
+
 // Render HTTPS Proxy Configuration
 if (
     !empty($_SERVER['HTTP_X_FORWARDED_PROTO']) &&
