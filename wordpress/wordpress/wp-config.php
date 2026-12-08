@@ -48,14 +48,14 @@ define( 'DB_COLLATE', '' );
  *
  * @since 2.6.0
  */
-define('AUTH_KEY',         'sYYKY9P(V:bqGsLAu`?:Q3#]}y*MGU9nsW-kjU1oBvq]@9cpLFn<%-^LKFJ=4*kc');
-define('SECURE_AUTH_KEY',  'j`Z&~tLVA+e%oct(SVoDB!Uz>]%.:,I|g7W`GRBNuv,=y+?%fp/.|9MiWXnoJob~');
-define('LOGGED_IN_KEY',    ';vm:[AhJz$YY;s,xG<D[&%f1}s/!|5h{Q5@XlQuIPY#}`J1i6w3=4>hJ7~Y8l=6h');
-define('NONCE_KEY',        'JoqY=_4[bI/f%[hD#eU ym+FHMbMDLVqo@>z@X_ys}|>$I,m?}P`bK9ANjCVJV^K');
-define('AUTH_SALT',        'Lb_=gF?KIng1@+CrB|D&&*!6&V8K>,1&Mpaw>+./70q0Uxw.EuD-NIV!1+Kz$*||');
-define('SECURE_AUTH_SALT', 'gs@it@$5#>DzsP-;l,Y5YvUVgc/vH&8dL0Tb1EJJjja@e|W^ts>$wl<lHFR AfEZ');
-define('LOGGED_IN_SALT',   '4~~t*2on1l576oK]LBj-1~fWF7b+<~lAdNzf1N#:>;6F(H?In?o[cZzgYgF,T;q]');
-define('NONCE_SALT',       'ri4ghgzEv+QDg`:@PF^2d?lW#wbn^/L.owaTQ$}8[<!lX9IK5ebUe`=C--?a)B+Y');
+define('AUTH_KEY',         'N/e{`7kDe&qIHLT!VbB<AU)U]oOl>sh)A;~{U%-=b7W7S%V53nc1:yGhDj!w LfP');
+define('SECURE_AUTH_KEY',  '7=5S9`Rg8rUQVe! e$o,W-N&zI+6jBOc,B)vctJ=@p}MxRrdjHH#:{m1k,pB-SgB');
+define('LOGGED_IN_KEY',    'c>gS2i$ZOLuaO{1j@e.ZUcB4LeB;8Q[^>~Bqg+1}iig `72uZ1gbvII#2*+Uv-ZO');
+define('NONCE_KEY',        '|yOp()x [w.8EUzn`}zx3pk1_k`U5[jZf4//eJ1Nn/HP;NrA5jI*I(OqV%t?dy}W');
+define('AUTH_SALT',        '7cW%}tcxPA{ox!M)kZ{N@iueUUbL0V,F}CS=eFg5%h+,Q%>t6xmED1&6.Qwe$O0(');
+define('SECURE_AUTH_SALT', '].p>li^-&X~)q*J%5$;+HV2*6ya1&7/`&%94zHg?JTVPtQ$J)b[rE-%p.gay{|0c');
+define('LOGGED_IN_SALT',   'vbZAWp2z*>}Lgd:DsF.e3T!OB#(do7!P@TkFRr!&F+=n6~AC*I$e-#C*k$.|gIq{');
+define('NONCE_SALT',       'sePjPp!2gFN*W5]||k3Ucq$I7)JJ-j9R aBs`v6RgIV-M-2({gH#|AOZV0}~=w[Q');
 
 /**#@-*/
 
