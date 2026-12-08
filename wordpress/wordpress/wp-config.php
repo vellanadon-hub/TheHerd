@@ -100,7 +100,7 @@ define( 'FORCE_SSL_ADMIN', false );
 // Render HTTPS Proxy Configuration
 // Render HTTPS Proxy Configuration
 $_SERVER['HTTPS'] = 'on';
-define( 'COOKIE_DOMAIN', false );
+define( 'COOKIE_DOMAIN', true );
 
 
 
